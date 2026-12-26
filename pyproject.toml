@@ -1,2 +1,2 @@
 [tool.vercel]
-entrypoint = "api.stitch:handler"
+entrypoint = "api.stitch:app"
